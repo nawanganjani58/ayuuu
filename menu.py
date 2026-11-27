@@ -1,5 +1,5 @@
 import streamlit as st
-import mysql.connector
+from database import koneksi
 import pandas as pd
 
 
